@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "emotion": "tristeza",
+    "text": "Tristeza está ligada a sentimentos de perda, desânimo, vazio e vontade de chorar. Exemplos: 'nada faz sentido', 'estou cansado de tudo', 'não vejo mais graça em nada'."
+  },
+  {
+    "id": 2,
+    "emotion": "alegria",
+    "text": "Alegria está ligada a satisfação, entusiasmo, otimismo e energia positiva. Exemplos: 'estou muito feliz hoje', 'não consigo parar de sorrir', 'foi o melhor dia da minha vida'."
+  },
+  {
+    "id": 3,
+    "emotion": "raiva",
+    "text": "Raiva envolve irritação, frustração e vontade de confronto. Exemplos: 'isso me irrita demais', 'não aguento mais essa situação', 'tenho vontade de explodir'."
+  },
+  {
+    "id": 4,
+    "emotion": "medo",
+    "text": "Medo está ligado à insegurança, ansiedade e sensação de ameaça. Exemplos: 'estou com medo do que vai acontecer', 'não consigo dormir de preocupação', 'isso me deixa nervoso'."
+  }
+]

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reconhecimento de Emoções - LLM Local</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Reconhecimento de Emoções em Texto</h1>
+    <p>LLM Local + RAG + Electron</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <h2>Digite um texto</h2>
+      <textarea id="userText" rows="6" placeholder="Ex: Eu estou cansado de tudo, parece que nada dá certo..."></textarea>
+      <button id="analyzeBtn">Analisar Emoção</button>
+    </section>
+
+    <section class="results-section">
+      <h2>Resultado</h2>
+      <div id="resultBox">
+        <p><strong>Emoção:</strong> <span id="emotionValue">-</span></p>
+        <p><strong>Intensidade:</strong> <span id="intensityValue">-</span></p>
+        <p><strong>Explicação:</strong></p>
+        <p id="explanationValue">-</p>
+        <p><strong>Sugestões:</strong></p>
+        <p id="suggestionsValue">-</p>
+      </div>
+    </section>
+
+    <section class="rag-section">
+      <h2>Contexto utilizado (RAG)</h2>
+      <ul id="ragList"></ul>
+    </section>
+
+    <section class="raw-section">
+      <h2>Resposta bruta do modelo</h2>
+      <pre id="rawOutput"></pre>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
